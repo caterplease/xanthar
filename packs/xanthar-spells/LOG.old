@@ -1,0 +1,5 @@
+2026/07/15-15:30:58.426 edc Delete type=3 #1
+2026/07/15-15:32:30.961 53b8 Level-0 table #5: started
+2026/07/15-15:32:30.966 53b8 Level-0 table #5: 144006 bytes OK
+2026/07/15-15:32:30.969 53b8 Delete type=0 #3
+2026/07/15-15:32:30.969 53b8 Manual compaction at level-0 from '!items!310v6fAHzG5OcOGo' @ 72057594037927935 : 1 .. '!items.effects!CnBI9Osq9tombo9W.absorbElements5x' @ 0 : 0; will stop at (end)

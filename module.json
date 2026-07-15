@@ -1,0 +1,35 @@
+{
+  "id": "xanthars-guide-to-everything",
+  "title": "Xanthar's Guide to Everything",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "manifest": "https://github.com/caterplease/xanthar/releases/download/Latest/module.json",
+  "download" : "https://github.com/caterplease/xanthar/releases/download/Latest/xanthars-guide-to-everything.zip",
+  "description": "<p>Xanthar's Guide to Everything is the first expansion to the Dungeons and Dragons 5th Edition Roleplaying Game.</p>",
+  "authors": [
+    {
+      "name": "Wizards of the Coast",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "xanthar-spells",
+      "label": "Spells",
+      "path": "packs/xanthar-spells",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ]
+}
